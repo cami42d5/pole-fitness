@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="da">
   <head>
     <meta charset="utf-8">
@@ -13,7 +13,10 @@
     <div class="site-shell">
       <header class="site-header">
         <a class="brand" href="index.html" aria-label="PGI Pole Fitness – gå til forsiden">
-          <img src="images/pgi-logo.png" alt="">
+          <picture>
+            <source type="image/webp" srcset="images/pgi-logo-128.webp 128w, images/pgi-logo-256.webp 256w" sizes="(max-width: 900px) 82px, 111px">
+            <img src="images/pgi-logo.png" alt="" width="1254" height="1254" decoding="async">
+          </picture>
           <span>PGI Pole Fitness</span>
         </a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Åbn eller luk menuen">
@@ -37,7 +40,10 @@
             <a class="button-primary" href="kom-i-gang.html">Kom i gang</a>
           </div>
           <div class="hero__media hero__media--equipment">
-            <img src="images/need-to-have.png" alt="Træningstøj og en klud ligger klar ved en pole.">
+            <picture>
+              <source type="image/webp" srcset="images/need-to-have-640.webp 640w, images/need-to-have-960.webp 960w, images/need-to-have-1440.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), min(65vw, 927px)">
+              <img src="images/need-to-have.png" alt="Træningstøj og en klud ligger klar ved en pole." width="1448" height="1086" decoding="async" fetchpriority="high">
+            </picture>
           </div>
         </section>
 
@@ -54,7 +60,10 @@
 
           <article class="feature-card">
             <div class="feature-card__media">
-              <img src="images/nice-to-have.jpeg" alt="Knæbeskyttere og forskellige grip-produkter ved en pole.">
+              <picture>
+                <source type="image/webp" srcset="images/nice-to-have-480.webp 480w, images/nice-to-have-800.webp 800w, images/nice-to-have-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), min(42vw, 583px)">
+                <img src="images/nice-to-have.jpeg" alt="Knæbeskyttere og forskellige grip-produkter ved en pole." width="4032" height="3024" loading="lazy" decoding="async">
+              </picture>
             </div>
             <div class="feature-card__body">
               <h2>Rart at have – men ikke nødvendigt</h2>

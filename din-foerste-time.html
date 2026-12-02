@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="da">
   <head>
     <meta charset="utf-8">
@@ -13,7 +13,10 @@
     <div class="site-shell">
       <header class="site-header">
         <a class="brand" href="index.html" aria-label="PGI Pole Fitness – gå til forsiden">
-          <img src="images/pgi-logo.png" alt="">
+          <picture>
+            <source type="image/webp" srcset="images/pgi-logo-128.webp 128w, images/pgi-logo-256.webp 256w" sizes="(max-width: 900px) 82px, 111px">
+            <img src="images/pgi-logo.png" alt="" width="1254" height="1254" decoding="async">
+          </picture>
           <span>PGI Pole Fitness</span>
         </a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Åbn eller luk menuen">
@@ -37,7 +40,10 @@
             <a class="button-primary" href="toej-og-udstyr.html">Se, hvad du skal have med</a>
           </div>
           <div class="hero__media hero__media--first-class">
-            <img src="images/pole-fitness.JPG" alt="En poleudøver træner udendørs på en platform i en mark.">
+            <picture>
+              <source type="image/webp" srcset="images/pole-fitness-640.webp 640w, images/pole-fitness-960.webp 960w, images/pole-fitness-1440.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), min(65vw, 927px)">
+              <img src="images/pole-fitness.JPG" alt="En poleudøver træner udendørs på en platform i en mark." width="2048" height="1349" decoding="async" fetchpriority="high">
+            </picture>
           </div>
         </section>
 

@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="da">
   <head>
     <meta charset="utf-8">
@@ -13,7 +13,10 @@
     <div class="site-shell">
       <header class="site-header">
         <a class="brand" href="index.html" aria-label="PGI Pole Fitness – gå til forsiden">
-          <img src="images/pgi-logo.png" alt="">
+          <picture>
+            <source type="image/webp" srcset="images/pgi-logo-128.webp 128w, images/pgi-logo-256.webp 256w" sizes="(max-width: 900px) 82px, 111px">
+            <img src="images/pgi-logo.png" alt="" width="1254" height="1254" decoding="async">
+          </picture>
           <span>PGI Pole Fitness</span>
         </a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Åbn eller luk menuen">
@@ -38,7 +41,10 @@
             <a class="button-primary" href="din-foerste-time.html">Se her, hvordan timen foregår</a>
           </div>
           <div class="hero__media">
-            <img src="images/pole-fitness-dance.png" alt="Tre deltagere træner benstræk ved hver sin pole i træningssalen.">
+            <picture>
+              <source type="image/webp" srcset="images/pole-fitness-dance-640.webp 640w, images/pole-fitness-dance-960.webp 960w, images/pole-fitness-dance-1440.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), min(65vw, 927px)">
+              <img src="images/pole-fitness-dance.png" alt="Tre deltagere træner benstræk ved hver sin pole i træningssalen." width="1448" height="1086" decoding="async" fetchpriority="high">
+            </picture>
           </div>
         </section>
 
@@ -54,11 +60,11 @@
               <p>Ud over de fysiologiske fordele får du også et godt og trygt socialt netværk.</p>
             </article>
           </div>
-          <div class="link-cards" aria-label="Læs mere">
+          <nav class="link-cards" aria-label="Læs mere">
             <a class="link-card" href="kom-i-gang.html">Kan jeg være med som ny?</a>
             <a class="link-card" href="din-foerste-time.html">Hvordan foregår timen?</a>
             <a class="link-card" href="toej-og-udstyr.html">Hvad skal jeg have med?</a>
-          </div>
+          </nav>
         </section>
       </main>
 
