@@ -42,6 +42,7 @@ html {
 }
 
 body {
+  position: relative;
   min-width: 320px;
   margin: 0;
   overflow-x: hidden;
@@ -55,13 +56,15 @@ body {
 }
 
 body::before {
+  --decoration-height: 1367px;
   position: absolute;
   z-index: -1;
   top: 152px;
+  bottom: 0;
   left: max(0px, calc((100vw - var(--page-max)) / 2));
   width: min(59.52vw, 857px);
-  height: 1367px;
-  background: url("images/pole-decoration.svg") left top / 100% 100% no-repeat;
+  max-height: var(--decoration-height);
+  background: url("images/pole-decoration.svg") left top / 100% var(--decoration-height) no-repeat;
   content: "";
   opacity: 0.1;
   pointer-events: none;
@@ -546,9 +549,9 @@ main {
   }
 
   body::before {
+    --decoration-height: 1100px;
     top: 120px;
     width: 80vw;
-    height: 1100px;
   }
 
   .site-header {
